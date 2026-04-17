@@ -1,0 +1,6 @@
+@CodeAlpha_ResturantManagementSystem_HostAddress = http://localhost:5134
+
+GET {{CodeAlpha_ResturantManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
